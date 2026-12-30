@@ -460,7 +460,7 @@ projects:
     name: Which Story First
     status: shipped
     repo: Peter-A-P/feed-ranking
-    demo: https://red-smoke-0c11e820f.6.azurestaticapps.net
+    demo: https://feed.peterparker.ca
     demo_note: >-
       Retrain a simulated feed round by round and see how much of the day's news it still picks
       from, with each fix beside it. Then the offline estimates against the truth they were
