@@ -458,20 +458,24 @@ projects:
     themes: [decisioning]
     slug: feed-ranking
     name: Which Story First
-    status: building
+    status: shipped
     repo: Peter-A-P/feed-ranking
+    demo: https://red-smoke-0c11e820f.6.azurestaticapps.net
+    demo_note: >-
+      Retrain a simulated feed round by round and see how much of the day's news it still picks
+      from, with each fix beside it. Then the offline estimates against the truth they were
+      sealed before, and what variety costs in relevance, every number with its interval.
     technical_line: >-
       two-tower retriever (Keras 3) · cross-encoder re-ranking ·
       HNSW index against FAISS · MIND-large, 15M impressions ·
       off-policy estimates, sealed first · feedback-loop collapse ·
       price of variety in relevance · DuckDB against PySpark
     one_liner: >-
-      A news feed that learns from its own clicks narrows what each reader sees, round after
-      round, and the usual offline score cannot tell you which ranker will do better live.
-      This project measures both: how many retraining rounds it takes for a feed to collapse
-      onto a few topics, and what stops it; how wrong an offline estimate of a ranker is when
-      it is sealed before the randomised truth is opened; and what relevance a reader gives up
-      for each step of variety.
+      In simulation, a news feed that keeps learning from its own clicks ends up choosing from a
+      small share of the day's stories, and the usual offline score cannot tell you which ranker
+      will do better live. This project measures whether the usual fixes stop it, how wrong
+      an offline estimate is when sealed before the randomised truth is opened, and what each
+      step of variety costs in relevance.
 
   - number: "20"
     themes: [decisioning]
@@ -1086,3 +1090,12 @@ log:
     status: shipped
     note: >-
       Seventeen decision models, which answer with a probability for each option instead of text, joined four current text models on the same calibrated questions and the same ability scale. The best rank alongside current text models for about five cents a full test. A defect that had dropped two models' settings since September was fixed and both were rerun, with little change. The demo now covers sixteen models.
+  - date: 2026-12-29
+    project: "19"
+    status: shipped
+    note: >-
+      Public at v0.1.0. In simulation, a feed retrained thirty times on its own clicks went from
+      picking 99 percent of the day's stories to 14 percent in the central
+      case, and no way of retraining tried stopped it. The plan expected each reader's list to
+      narrow; that held in one reader setting of nine. On real video logs, three of four
+      offline estimates ranked the best model last.
