@@ -481,8 +481,13 @@ projects:
     themes: [decisioning]
     slug: contextual-bandits
     name: Learn Which Message Works, While Sending It
-    status: building
+    status: shipped
     repo: Peter-A-P/contextual-bandits
+    demo: https://bandits.peterparker.ca
+    demo_note: >-
+      See each learning policy race a fixed A/B test, send by send. Then see how far seven
+      offline estimates land from the truth, which customers pay for the learning, and how
+      long each policy takes to notice that a message has stopped working.
     technical_line: >-
       contextual bandits, eight policies · Thompson sampling ·
       off-policy estimators against truth · Open Bandit Dataset, Hillstrom ·
@@ -491,10 +496,9 @@ projects:
     one_liner: >-
       An organisation that sends one of several messages can learn which works for whom while
       it sends them, instead of running a fixed A/B test and then committing. This project
-      measures what that buys, on a real randomised email experiment and 26 million logged
-      recommendations: what a learning policy earns against a fixed split, how far
-      off-policy estimates are from the truth, who pays for exploring, and how soon a policy
-      notices when a message stops working.
+      measures what that buys on a real email experiment and 26 million logged
+      recommendations: the gain, how far offline estimates are from the truth, who pays for
+      the learning, and how soon a policy notices a message has stopped working.
 
 # The status log. One entry for every change of a project's status, in the same edit as
 # the status itself; the build refuses a log whose latest entry disagrees with the card.
@@ -1099,3 +1103,12 @@ log:
       case, and no way of retraining tried stopped it. The plan expected each reader's list to
       narrow; that held in one reader setting of nine. On real video logs, three of four
       offline estimates ranked the best model last.
+  - date: 2026-12-29
+    project: "20"
+    status: shipped
+    note: >-
+      Public at v0.1.0, with the results at bandits.peterparker.ca. In simulation on a real
+      email experiment, the best learner lost 27 to 47 percent fewer visits than a fixed A/B
+      test over 200,000 sends, but two of the learners tried lost more than the test. Rural
+      customers carried 16 percent more than their share of the learning cost, and none of
+      the three fixes tried helped.
