@@ -42,7 +42,7 @@ projects:
     themes: [decisioning, fraud]
     slug: intervention-targeting
     name: Spend It Where It Changes the Outcome
-    status: shipped
+    status: live
     repo: Peter-A-P/intervention-targeting-engine
     demo: https://targeting.peterparker.ca
     demo_note: >-
@@ -66,7 +66,7 @@ projects:
     themes: [llm-eval]
     slug: model-selection
     name: Model Selection at a Tenth of the Cost
-    status: shipped
+    status: live
     repo: Peter-A-P/model-selection-tenth-cost
     demo: https://adaptive.peterparker.ca
     demo_note: >-
@@ -158,7 +158,7 @@ projects:
     themes: [llm-eval, platform]
     slug: fraction-of-the-bill
     name: Frontier Quality at a Fraction of the Bill
-    status: shipped
+    status: live
     repo: Peter-A-P/fraction-of-the-bill
     demo: https://smallmodel.peterparker.ca
     demo_note: >-
@@ -207,7 +207,7 @@ projects:
     themes: [decisioning]
     slug: capacity-planning-forecaster
     name: How Many Crews, and How Sure
-    status: shipped
+    status: live
     repo: Peter-A-P/capacity-planning-forecaster
     demo: https://capacity.peterparker.ca
     demo_note: >-
@@ -255,7 +255,7 @@ projects:
     themes: [agents, platform]
     slug: self-healing-production-ai
     name: From Failure to Reviewed Fix, in Minutes
-    status: shipped
+    status: live
     repo: Peter-A-P/failure-to-reviewed-fix
     demo: https://triage.peterparker.ca
     demo_note: >-
@@ -458,7 +458,7 @@ projects:
     themes: [decisioning]
     slug: feed-ranking
     name: Which Story First
-    status: shipped
+    status: live
     repo: Peter-A-P/feed-ranking
     demo: https://feed.peterparker.ca
     demo_note: >-
@@ -482,7 +482,7 @@ projects:
     themes: [decisioning]
     slug: contextual-bandits
     name: Learn Which Message Works, While Sending It
-    status: shipped
+    status: live
     repo: Peter-A-P/contextual-bandits
     demo: https://bandits.peterparker.ca
     demo_note: >-
@@ -1096,6 +1096,36 @@ log:
     note: >-
       Seventeen decision models, which answer with a probability for each option instead of text, joined four current text models on the same calibrated questions and the same ability scale. The best rank alongside current text models for about five cents a full test. A defect that had dropped two models' settings since September was fixed and both were rerun, with little change. The demo now covers sixteen models.
   - date: 2026-12-29
+    project: "01"
+    status: live
+    note: >-
+      Marked live: the results site is up at targeting.peterparker.ca. Nothing about the
+      measurements has changed.
+  - date: 2026-12-29
+    project: "02"
+    status: live
+    note: >-
+      Marked live: the results site is up at adaptive.peterparker.ca. Nothing about the
+      measurements has changed.
+  - date: 2026-12-29
+    project: "06"
+    status: live
+    note: >-
+      Marked live: the results site is up at smallmodel.peterparker.ca. Nothing about the
+      measurements has changed.
+  - date: 2026-12-29
+    project: "08"
+    status: live
+    note: >-
+      Marked live: the results site is up at capacity.peterparker.ca. Nothing about the
+      measurements has changed.
+  - date: 2026-12-29
+    project: "10"
+    status: live
+    note: >-
+      Marked live: the results site is up at triage.peterparker.ca. Nothing about the
+      measurements has changed.
+  - date: 2026-12-29
     project: "19"
     status: shipped
     note: >-
@@ -1113,3 +1143,15 @@ log:
       test over 200,000 sends, but two of the learners tried lost more than the test. Rural
       customers carried 16 percent more than their share of the learning cost, and none of
       the three fixes tried helped.
+  - date: 2026-12-29
+    project: "19"
+    status: live
+    note: >-
+      Marked live: the results site is up at feed.peterparker.ca. Nothing about the
+      measurements has changed.
+  - date: 2026-12-29
+    project: "20"
+    status: live
+    note: >-
+      Marked live: the results site is up at bandits.peterparker.ca. Nothing about the
+      measurements has changed.
