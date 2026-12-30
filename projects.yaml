@@ -462,20 +462,21 @@ projects:
     repo: Peter-A-P/feed-ranking
     demo: https://feed.peterparker.ca
     demo_note: >-
-      Retrain a simulated feed round by round and see how much of the day's news it still picks
-      from, with each fix beside it. Then the offline estimates against the truth they were
-      sealed before, and what variety costs in relevance, every number with its interval.
+      Watch the stories disappear round by round as a simulated feed learns from its
+      clicks. Then choose which of five versions you would launch, and see how each one
+      really did. The main results say what they mean in practice, with the technical
+      detail folded away.
     technical_line: >-
       two-tower retriever (Keras 3) · cross-encoder re-ranking ·
       HNSW index against FAISS · MIND-large, 15M impressions ·
       off-policy estimates, sealed first · feedback-loop collapse ·
       price of variety in relevance · DuckDB against PySpark
     one_liner: >-
-      In simulation, a news feed that keeps learning from its own clicks ends up choosing from a
-      small share of the day's stories, and the usual offline score cannot tell you which ranker
-      will do better live. This project measures whether the usual fixes stop it, how wrong
-      an offline estimate is when sealed before the randomised truth is opened, and what each
-      step of variety costs in relevance.
+      In a simulation, a news feed that learned from its own clicks got 55% more of them
+      within a month, while 86% of its stories stopped reaching anyone. On real data
+      from a video app, the usual test before a launch picked a version that scored 23%
+      lower on clicks than the best one. This project measures both problems, tries the
+      usual fixes, and shows what would have caught them.
 
   - number: "20"
     themes: [decisioning]
